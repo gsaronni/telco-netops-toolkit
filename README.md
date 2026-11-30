@@ -18,8 +18,8 @@ Scripts written while operating a production network (Cisco, F5 BIG-IP, Linux) f
 Clone:
 
 ```bash
-git clone https://github.com/gsaronni/network-automation.git
-cd network-automation
+git clone https://github.com/gsaronni/telco-netops-toolkit.git
+cd telco-netops-toolkit
 ```
 
 ## F5 patching automation
